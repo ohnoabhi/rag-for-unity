@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Local data (see PROJECT_SPEC.md §12): raw docs and derived artifacts stay local
+data/raw/
+data/processed/
+data/chunks/
+data/indexes/
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
