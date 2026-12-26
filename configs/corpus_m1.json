@@ -1,0 +1,250 @@
+{
+  "corpus_id": "m1",
+  "description": "Milestone 1 debug corpus: pages around 'I released an Addressable but memory did not drop'.",
+  "engine_version": "6000.0",
+  "archive": {
+    "path": "data/archive/UnityDocumentation-6000.0.zip",
+    "download_url": "https://cloudmedia-docs.unity3d.com/docscloudstorage/en/6000.0/UnityDocumentation.zip",
+    "root": "Documentation/en/",
+    "url_base": "https://docs.unity3d.com/6000.0/Documentation/"
+  },
+  "sources": [
+    {
+      "document_id": "addressables-memorymanagement",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/MemoryManagement.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-memory-assetbundles",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/memory-assetbundles.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-unloadingaddressableassets",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/UnloadingAddressableAssets.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-addressableassetsasyncoperationhandle",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/AddressableAssetsAsyncOperationHandle.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-load-assets-asynchronous",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/load-assets-asynchronous.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-loadingassetreferences",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/LoadingAssetReferences.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-load-assets",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/load-assets.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-assetdependencies",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/AssetDependencies.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-build-shared-assetbundles",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/build-shared-assetbundles.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-packinggroupsasbundles",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/PackingGroupsAsBundles.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-loadingassetbundles",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/LoadingAssetBundles.html",
+      "source_type": "package_manual",
+      "topic": "addressables",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "addressables-profilermodule",
+      "origin": "http",
+      "url": "https://docs.unity3d.com/Packages/com.unity.addressables@2.2/manual/ProfilerModule.html",
+      "source_type": "package_manual",
+      "topic": "profiling",
+      "package": {
+        "name": "com.unity.addressables",
+        "version": "2.2.2"
+      }
+    },
+    {
+      "document_id": "manual-assetbundlesintro",
+      "origin": "archive",
+      "archive_path": "Manual/AssetBundlesIntro.html",
+      "source_type": "manual",
+      "topic": "assetbundles"
+    },
+    {
+      "document_id": "manual-assetbundles-native",
+      "origin": "archive",
+      "archive_path": "Manual/AssetBundles-Native.html",
+      "source_type": "manual",
+      "topic": "assetbundles"
+    },
+    {
+      "document_id": "manual-assetbundles-dependencies",
+      "origin": "archive",
+      "archive_path": "Manual/AssetBundles-Dependencies.html",
+      "source_type": "manual",
+      "topic": "assetbundles"
+    },
+    {
+      "document_id": "manual-performance-memory-overview",
+      "origin": "archive",
+      "archive_path": "Manual/performance-memory-overview.html",
+      "source_type": "manual",
+      "topic": "memory"
+    },
+    {
+      "document_id": "manual-performance-native-memory-introduction",
+      "origin": "archive",
+      "archive_path": "Manual/performance-native-memory-introduction.html",
+      "source_type": "manual",
+      "topic": "memory"
+    },
+    {
+      "document_id": "manual-performance-managed-memory-introduction",
+      "origin": "archive",
+      "archive_path": "Manual/performance-managed-memory-introduction.html",
+      "source_type": "manual",
+      "topic": "memory"
+    },
+    {
+      "document_id": "manual-performance-garbage-collector",
+      "origin": "archive",
+      "archive_path": "Manual/performance-garbage-collector.html",
+      "source_type": "manual",
+      "topic": "memory"
+    },
+    {
+      "document_id": "manual-profilermemory",
+      "origin": "archive",
+      "archive_path": "Manual/ProfilerMemory.html",
+      "source_type": "manual",
+      "topic": "profiling"
+    },
+    {
+      "document_id": "manual-profiler-memory-introduction",
+      "origin": "archive",
+      "archive_path": "Manual/profiler-memory-introduction.html",
+      "source_type": "manual",
+      "topic": "profiling"
+    },
+    {
+      "document_id": "manual-com-unity-memoryprofiler",
+      "origin": "archive",
+      "archive_path": "Manual/com.unity.memoryprofiler.html",
+      "source_type": "manual",
+      "topic": "profiling"
+    },
+    {
+      "document_id": "api-assetbundle-unload",
+      "origin": "archive",
+      "archive_path": "ScriptReference/AssetBundle.Unload.html",
+      "source_type": "scripting_api",
+      "topic": "assetbundles"
+    },
+    {
+      "document_id": "api-assetbundle-unloadasync",
+      "origin": "archive",
+      "archive_path": "ScriptReference/AssetBundle.UnloadAsync.html",
+      "source_type": "scripting_api",
+      "topic": "assetbundles"
+    },
+    {
+      "document_id": "api-resources-unloadunusedassets",
+      "origin": "archive",
+      "archive_path": "ScriptReference/Resources.UnloadUnusedAssets.html",
+      "source_type": "scripting_api",
+      "topic": "memory"
+    },
+    {
+      "document_id": "api-scripting-garbagecollector",
+      "origin": "archive",
+      "archive_path": "ScriptReference/Scripting.GarbageCollector.html",
+      "source_type": "scripting_api",
+      "topic": "memory"
+    },
+    {
+      "document_id": "api-profiling-profiler-gettotalallocatedmemorylong",
+      "origin": "archive",
+      "archive_path": "ScriptReference/Profiling.Profiler.GetTotalAllocatedMemoryLong.html",
+      "source_type": "scripting_api",
+      "topic": "profiling"
+    }
+  ]
+}
